@@ -3,9 +3,12 @@
 ### 理由
   - 分散システムへの理解を深めるため
 ### これだけは譲れないポイント
-  - 利用技術
-    - Scala (Akka)
-    - Kubernetes
+  - フロントエンド
+    - 未定 
+  - バックエンド
+    - Golang (gRPC, GraphQL): Simple API
+    - Scala (Akka): Message Queuing Service
+    - Kubernetes: FaaS, System Backend
 ### コントリビューター
 - [@YTakahashii](https://github.com/YTakahashii)
 - [@kmdkuk](https://github.com/kmdkuk)
